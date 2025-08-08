@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>학나래 상사 | 공식 홈페이지</title>
+  <meta name="description" content="학나래 상사(Hak Narae Trading Co., Ltd.) 공식 홈페이지. 해외소싱·조달·무역대행, 문의 및 견적 요청." />
+  <style>
+    :root {
+      --bg: #fff8e1;
+      --card: #fff3c4;
+      --text: #3a2f00;
+      --muted: #6d5e00;
+      --accent: #ffcd00;
+      --accent-2: #ffe870;
+      --ring: #e0c341;
+    }
+    html, body {margin:0; padding:0; height:100%;}
+    body {
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, "Noto Sans KR", Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+    }
+    a { color: var(--text); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+    .nav {
+      position: sticky; top: 0; backdrop-filter: blur(8px);
+      background: rgba(255,248,225,0.9); border-bottom: 1px solid var(--ring);
+      z-index: 50;
+    }
+    .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+    .brand { display:flex; align-items:center; gap:10px; font-weight: 700; letter-spacing: 0.3px; font-size: 18px; }
+    .brand-badge { width: 28px; height: 28px; border-radius: 8px; background: linear-gradient(135deg, var(--accent), var(--accent-2)); box-shadow: 0 0 0 3px rgba(255,205,0,0.25); }
+    .nav-links { display: flex; gap: 20px; font-size: 14px; }
+
+    .btn { display:inline-flex; align-items:center; gap:8px; padding: 10px 16px; border-radius: 10px; border:1px solid var(--ring); background: var(--accent); color: var(--text); font-weight:600; }
+    .btn:hover { background: var(--accent-2); }
+    .btn-primary { background: var(--accent); border-color: var(--ring); }
+
+    .hero { padding: 80px 0 60px; }
+    .hero-grid { display:grid; grid-template-columns: 1.2fr 1fr; gap: 40px; align-items: center; }
+    .eyebrow { display:inline-block; padding:6px 10px; border-radius:999px; border:1px solid var(--ring); color: var(--muted); font-size:12px; letter-spacing: .2px; }
+    h1 { font-size: clamp(32px, 4vw, 52px); line-height: 1.15; margin: 16px 0; }
+    .lead { color: var(--muted); font-size: 18px; }
+    .hero-cta { margin-top: 18px; display:flex; gap:12px; flex-wrap: wrap; }
+    .card { background: var(--card); border:1px solid var(--ring); border-radius: 16px; padding: 18px; }
+
+    .section { padding: 64px 0; }
+    .section h2 { font-size: clamp(24px, 3vw, 36px); margin: 0 0 12px; }
+    .section p { color: var(--muted); }
+
+    .features { display:grid; grid-template-columns: repeat(3,1fr); gap: 16px; margin-top: 18px; }
+    .feature { border:1px solid var(--ring); border-radius: 16px; padding: 18px; background: var(--card); }
+    .feature h3 { margin: 6px 0; font-size: 18px; }
+    .feature p { color: var(--muted); font-size: 14px; }
+
+    .showcase { display:grid; grid-template-columns: repeat(3,1fr); gap: 12px; margin-top: 18px; }
+    .shot { aspect-ratio: 16/10; border-radius: 14px; border:1px solid var(--ring); background: #fff9e6; display:flex; align-items:center; justify-content:center; color:#a89300; font-size:14px; }
+
+    .cta { text-align:center; padding: 72px 0; }
+
+    .contact { display:grid; grid-template-columns: 1.1fr 0.9fr; gap: 24px; margin-top: 18px; }
+    form { display:grid; gap: 12px; }
+    input, textarea { background:#fffdf5; border:1px solid var(--ring); border-radius: 10px; padding: 12px 14px; color: var(--text); font-size: 14px; }
+    input::placeholder, textarea::placeholder { color: #a89300; }
+
+    .footer { border-top:1px solid var(--ring); color:#6d5e00; padding: 28px 0; font-size: 14px; }
+
+    @media (max-width: 900px) {
+      .hero-grid { grid-template-columns: 1fr; }
+      .features, .showcase { grid-template-columns: 1fr; }
+      .contact { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="brand">
+        <div class="brand-badge" aria-hidden="true"></div>
+        학나래 상사
+      </div>
+      <nav class="nav-links">
+        <a href="#about">회사소개</a>
+        <a href="#products">제품/서비스</a>
+        <a href="#contact">문의</a>
+        <a class="btn" href="mailto:skywjtmd@naver.com?subject=%5B학나래%20상사%5D%20홈페이지%20문의">이메일 문의</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">해외소싱 · 조달 · 무역대행</span>
+        <h1>고객 산업에 딱 맞는<br>글로벌 조달·무역 솔루션</h1>
+        <p class="lead">해외 소싱부터 품질 검증, 양산 공급까지 한 곳에서. 필요한 사양을 알려주시면 시제품부터 양산까지 빠르게 연결합니다.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#contact">견적/상담 요청</a>
+          <a class="btn" href="#products">제품/서비스 보기</a>
+        </div>
+      </div>
+      <div class="card">
+        <div style="font-weight:700; margin-bottom:8px;">빠른 소개</div>
+        <p style="color:var(--muted); margin:0 0 8px;">학나래 상사(Hak Narae Trading Co., Ltd.)는 산업용 부품과 소재를 글로벌 네트워크로 조달·공급하는 B2B 파트너입니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container">
+      <h2>회사소개</h2>
+      <p>학나래 상사는 해외 소싱과 조달, 무역대행에 특화된 파트너로서, 신뢰 가능한 공급망을 통해 고객의 리드타임과 원가를 동시에 개선합니다.</p>
+    </div>
+  </section>
+
+  <section id="products" class="section">
+    <div class="container">
+      <h2>제품/서비스</h2>
+      <p>현재 상세 페이지는 <strong>준비 중</strong>입니다.</p>
+      <div class="features">
+        <div class="feature"><h3>서비스 A (준비 중)</h3></div>
+        <div class="feature"><h3>서비스 B (준비 중)</h3></div>
+        <div class="feature"><h3>서비스 C (준비 중)</h3></div>
+      </div>
+      <div class="showcase">
+        <div class="shot">임시 이미지</div>
+        <div class="shot">임시 이미지</div>
+        <div class="shot">임시 이미지</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="container">
+      <h2>필요 사양만 알려주세요. 견적은 24시간 내 회신합니다.</h2>
+      <p style="color:var(--muted);">도면/스펙/수량/납기 정보를 보내주시면 바로 검토하겠습니다.</p>
+      <a class="btn btn-primary" href="#contact">문의하기</a>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="container">
+      <h2>문의</h2>
+      <p>아래 양식 또는 이메일(<a href="mailto:skywjtmd@naver.com">skywjtmd@naver.com</a>)로 연락주세요.</p>
+      <div class="contact">
+        <form action="https://formspree.io/f/example" method="POST">
+          <input type="text" name="name" placeholder="성함 / 회사명" required>
+          <input type="email" name="email" placeholder="이메일" required>
+          <input type="text" name="phone" placeholder="연락처 (선택)">
+          <textarea name="message" rows="6" placeholder="필요 사양, 수량, 납기, 참고자료 링크 등" required></textarea>
+          <button class="btn btn-primary" type="submit">보내기</button>
+        </form>
+        <div class="card">
+          <div style="font-weight:700; margin-bottom:8px;">연락처</div>
+          <p style="color:var(--muted);">주소: 인천광역시 미추홀구 소성로 240 4동212호</p>
+          <p style="color:var(--muted);">이메일: skywjtmd@naver.com</p>
+          <p style="color:var(--muted);">전화: 010-7536-7170</p>
+          <p style="color:var(--muted);">사업자등록번호: 793-66-00618</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container" style="display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap;">
+      <div>© <span id="y"></span> 학나래 상사. All rights reserved.</div>
+      <div style="display:flex; gap:12px;">
+        <a href="#">개인정보처리방침</a>
+        <a href="#">이용약관</a>
+      </div>
+    </div>
+  </footer>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
